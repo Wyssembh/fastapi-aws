@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  app:
+    build: .
+    container_name: my-python-app
+    environment:
+      - MONGO_URL=mongodb+srv://wyssem_db:Wissem0430a*@pfe-cluster.os0k6e7.mongodb.net/?retryWrites=true&w=majority&appName=pfe-cluster
+    ports:
+      - "8000:8000"

@@ -1,0 +1,563 @@
+.form-news{
+    margin-top: 20px;
+    background-color: #f7f7f7;
+    padding: 20px;
+    width: 100%;
+    
+  }
+  .label-news{
+    font-size: 18px;
+    
+  
+  }
+ 
+  .content-area {
+    display: flex;
+    gap: 35px;
+    flex: 1;
+    width:  100%;
+  }
+  .submit-news{
+    
+    color: #fff;
+    background-color: #2563eb;
+    border-radius: 5px;
+    width: 200px;
+    
+  }
+.submit-news:hover{
+    background-color: #4CAF50; 
+    cursor: pointer; 
+    transition: background-color 0.3s ease; 
+}
+
+.btn-container {
+  display: flex;
+  justify-content: flex-end; 
+  margin-top: 10px;
+  width: 100%; 
+}
+
+.submit-employe{
+  margin-top: 15px;
+  color: #fff;
+  background-color: #2563eb;
+  border-radius: 5px;
+  width: 300px;
+  height: 35px;
+  margin-right: 50px;
+
+  
+}
+.submit-employe:hover{
+  background-color: #4CAF50; 
+  cursor: pointer; 
+  transition: background-color 0.3s ease; 
+}
+
+
+  .input-news {
+    width: 100%;
+    padding: 8px 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    margin-bottom: 15px; 
+  }
+  
+  .input-news:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 4px rgba(37, 99, 235, 0.5);
+  }
+  
+  .left-panel-news {
+    height: 100vh;
+    width: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .right-panel-news {
+    flex: -3;
+    width: 30%;
+    background: linear-gradient(to bottom, #f9fafb, #f1f5f9);
+    border-radius: var(--border-radius-lg);
+    padding: 25px;
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+
+.right-panel-archive {
+    flex: 1;
+    background: linear-gradient(to bottom, #f9fafb, #f1f5f9);
+    border-radius: var(--border-radius-lg);
+    padding: 25px;
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    padding: 15px;
+    border-bottom: 1px solid #ddd; 
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+h370 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    margin: 0; 
+}
+
+li:hover {
+    background-color: #f1f1f1; 
+    cursor: pointer; 
+    transition: background-color 0.3s ease; 
+}
+
+
+
+.news-item {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.news-content {
+    display: none; 
+    color: #555; 
+    margin-top: 10px;
+}
+
+.news-item:hover .news-content {
+    display: block;
+}
+
+.news-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    cursor: pointer; 
+}
+
+.newpaper-icon {
+    margin-right: 10px; /* Espacement entre l'icône et le texte */
+    font-size: 30px; /* Taille de l'icône */
+  }
+
+  .left-panel-service {
+    margin-top: 60px;
+    height: 100vh;
+    width: 80%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .right-panel-service {
+    flex: 1;
+    width: 50%;
+    background: linear-gradient(to bottom, #f9fafb, #f1f5f9);
+    border-radius: var(--border-radius-lg);
+    padding: 25px;
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    height: 80%;
+  }
+
+  .main-content {
+    width: 1280px;
+    flex: 1;
+    margin-left: -20px;
+    border-radius: var(--border-radius-xl) 0 0 var(--border-radius-xl);
+    padding: 35px 40px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 5;
+    height: auto; 
+    
+  }
+  .input-service-table {
+    display: block;
+    margin-top: 20px;
+    width: 60%;
+    padding: 0.2rem;
+    border-radius: 0.5rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  
+  .input-service-table:focus {
+    border-color: #3b82f6; 
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5);
+    outline: none;
+  }
+  
+  .form-service{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+  }
+
+  /* Mode Sombre */
+.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+/* Style du bouton */
+.toggle-dark-mode {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #444;
+  color: white;
+  transition: background 0.3s ease;
+}
+
+.toggle-dark-mode:hover {
+  background-color: #666;
+}
+
+/* Mode Clair (par défaut) */
+body {
+  background-color: #f5f5f5;
+  color: #000;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Mode Sombre */
+.dark-mode {
+  background-color: #121212;
+  
+}
+
+/* Appliquer aux composants qui ont une background blanche */
+.dark-mode .container, 
+.dark-mode .main-content, 
+.dark-mode .header, 
+.dark-mode .card,
+.dark-mode .recent-sales,
+.dark-mode .user-infoo {
+  background-color: #1e1e1e !important;
+  
+}
+
+/* Boutons en mode sombre */
+.dark-mode button {
+  background-color: #333;
+  color: white;
+  border: 1px solid #555;
+
+}
+
+.dark-mode tr,
+.dark-mode div
+ {
+  color: #000;
+}
+.dark-mode td, 
+.dark-mode span,
+.dark-mode h3,
+.dark-mode h1,
+.dark-mode label,
+.dark-mode .user-info-item p, 
+.dark-mode .user-info-item strong,
+.dark-mode .employe-form label,
+.dark-mode .employe-form input{
+  color: white;
+}
+
+.dark-mode tr,
+.dark-mode label,
+.dark-mode input,
+.dark-mode textarea
+
+ {
+  color: #000;
+}
+
+
+.dark-mode button:hover {
+  background-color: #444;
+}
+
+
+.password-form {
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+  gap: 10px;
+  background-color: white;
+  border-radius: 10px;
+
+
+}
+.form-size{
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+
+.input-password {
+  width: 80%;
+  padding: 7px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-bottom: 11.5px;
+}
+
+.error-message {
+  color: red;
+  font-size: 14px;
+}
+
+.success-message {
+  color: green;
+  font-size: 14px;
+}
+
+.submit-news {
+  background-color: #007bff;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.submit-news:hover {
+  background-color: green;
+}
+.ModeSombre{
+  width: 40%;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Style du switch */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px; /* Réduit la largeur du switch */
+  height: 24px; /* Réduit la hauteur du switch */
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px; /* Réduit la taille du cercle interne */
+  width: 18px; /* Réduit la taille du cercle interne */
+  border-radius: 50%;
+  left: 3px; /* Ajuste la position du cercle interne */
+  bottom: 3px; /* Ajuste la position du cercle interne */
+  background-color: white;
+  transition: 0.4s;
+}
+
+/* Lorsque le mode sombre est activé (checked) */
+input:checked + .slider {
+  background-color: #2196F3;
+}
+
+input:checked + .slider:before {
+  transform: translateX(27px); /* Déplace le cercle dans la nouvelle taille */
+}
+
+/* Ajout d'une animation de transition */
+.slider.round {
+  border-radius: 34px;
+}
+
+
+
+
+.quick-actions-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+  align-items: center;
+  width: 900px;
+
+}
+.quick-actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+
+}
+.action-button {
+  display: flex;
+  flex-direction: column;
+  height: 100px;
+  align-items: center;
+  background-color: #f0f0f0;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  
+}
+
+.chart-container {
+  width: 125%;
+  text-align: center;
+ 
+}
+
+.mr-8{
+  margin-right: 50px;
+}
+
+.user-infoo {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.user-info-container {
+  padding: 10px;
+
+  display: grid;
+  grid-template-columns: auto 1fr; 
+  gap: 10px 40px;
+}
+
+.user-info-container p {
+  margin: 0;
+  font-size: 16px;
+  color: #555;
+}
+
+.user-info-container p strong {
+  color: #000;
+  text-align: right;
+}
+
+
+.user-info-item {
+  margin-left: 10px;
+  margin-top: 10px;
+  padding: 10px;
+  margin-right: 100px;
+  display: grid;
+  grid-template-columns: auto 1fr; 
+  gap: 10px 40px;
+}
+
+
+.about-dashboard {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+ 
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.title-apropos {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 20px;
+  font-weight: bold;
+  color: #555;
+  margin-top: 15px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+ul li {
+  background: #f4f4f4;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 5px;
+  align-items: center;
+}
+
+ul li strong {
+  margin-left: 5px;
+  color: #000;
+}
+
+
+.modal-overlayy {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Dark transparent background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+
+.modal-contentt {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 450px;
+  max-width: 100%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+.modal-imagee {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
