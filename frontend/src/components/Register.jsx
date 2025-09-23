@@ -41,7 +41,7 @@ const Login = () => {
     }
 
     try {
-      const response = await fetch("http://localhost:8000/register/boss", {
+      const response = await fetch("http://emnio.wissem-bouhamda.com/register/boss", {
         method: "PUT",
         headers: {
           "Content-Type": "application/json",
