@@ -1170,8 +1170,8 @@ def get_aws_data(path):
         return None
 
 secret_data = get_aws_data("wiss")
-#AWS_ACCESS_KEY="AKIART2WAVLUNXUX5XXW"#secret_data["access_key"]
-#AWS_SECRET_KEY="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"#secret_data["secret_key"]
+#AWS_ACCESS_KEY=secret_data["access_key"]
+#AWS_SECRET_KEY=secret_data["secret_key"]
 
 from dotenv import load_dotenv
 import os
